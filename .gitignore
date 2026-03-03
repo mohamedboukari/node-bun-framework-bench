@@ -1,0 +1,31 @@
+node_modules/
+dist/
+.nest/
+
+# Build outputs
+*.js.map
+
+# Lockfiles (keep package-lock.json, ignore bun.lock)
+bun.lock
+package-lock.json
+bun.lockb
+
+
+# Generated report
+report.html
+
+# Environment
+.env
+.env.*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+
+*.swp
+*.swo
+
+

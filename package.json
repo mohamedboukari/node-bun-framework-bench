@@ -1,0 +1,20 @@
+{
+    "name": "js-framework-benchmark-root",
+    "version": "1.0.0",
+    "type": "module",
+    "scripts": {
+        "express": "cd express-benchmark && npm run start",
+        "fastify": "cd fastify-benchmark && npm run start",
+        "hono": "cd hono-benchmark && npm run start",
+        "elysia": "cd elysia-benchmark && bun run start",
+        "benchmark": "npx tsx benchmark/run.ts"
+    },
+    "dependencies": {
+        "autocannon": "^7.15.0",
+        "tsx": "^4.7.1"
+    },
+    "devDependencies": {
+        "@types/autocannon": "^7.12.7",
+        "@types/node": "^25.0.6"
+    }
+}
